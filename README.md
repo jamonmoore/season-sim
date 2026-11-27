@@ -19,3 +19,6 @@ shiny::runApp()
 
 ## Notes
 No data is needed. Defaults are illustrative, not from any specific team.
+
+## How AI was used
+Built iteratively with Claude: I described what I wanted, reviewed the results, and refined it over many rounds. I write R myself, so I also edited and extended the code by hand along the way.
